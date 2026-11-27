@@ -1,0 +1,3 @@
+Hello, World !
+LLD document editor
+[Image: img.jpg]Space in	between

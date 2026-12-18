@@ -19,7 +19,7 @@ public:
         this->code = code;
     }
 
-    string getCode() const
+    const string &getCode() const
     {
         return code;
     }
@@ -29,7 +29,7 @@ public:
         code = c;
     }
 
-    string getName() const
+    const string &getName() const
     {
         return name;
     }

@@ -1,5 +1,5 @@
 #ifndef RESTAURANT_H
-#define RESTAURNAT_H
+#define RESTAURANT_H
 
 #include <iostream>
 #include <vector>
